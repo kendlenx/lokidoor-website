@@ -1,11 +1,11 @@
 {
-  "name": "btdugunsalonu",
+  "name": "lokidoor",
   "version": "1.1.0",
   "license": "MIT",
   "author": {
-    "name": "Abdulbaki 'EGGSY' Dursun",
-    "email": "eggsydev@gmail.com",
-    "url": "https://eggsy.xyz"
+    "name": "Kendlenx",
+    "email": "kendlenx@gmail.com",
+    "url": "https://kendlenx.com"
   },
   "scripts": {
     "dev": "nuxt",
