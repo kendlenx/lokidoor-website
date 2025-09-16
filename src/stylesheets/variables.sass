@@ -1,16 +1,31 @@
-@import "~bulma/sass/utilities/_all";
+// ----------------------------
+// SCSS Değişkenler ve Özelleştirmeler
+// ----------------------------
 
+// Link renkleri
 $link-hover-color: #0000ff;
 
+// Navbar renkleri
 $navbar-background-color: #0A0A0A;
 $navbar-item-color: #000000;
 $navbar-item-hover-background-color: #212121;
 $navbar-burger-color: #ffffff;
 
+// Carousel renkleri
 $carousel-arrow-background: #212121;
 $carousel-arrow-color: #ffffff;
 $carousel-indicator-background: #ffffff;
 $carousel-indicator-color: #212121;
 
-@import "~bulma";
-@import "~buefy/src/scss/buefy";
+// ----------------------------
+// Importlar
+// ----------------------------
+
+// Bulma utilities
+@import "bulma/sass/utilities/_all";
+
+// Ana Bulma
+@import "bulma";
+
+// Buefy (SCSS dosyaları için path direkt node_modules üzerinden)
+@import "buefy/src/scss/buefy";
