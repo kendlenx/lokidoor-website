@@ -6,24 +6,24 @@ export default {
   rootDir: "./",
   srcDir: "./src",
   head: {
-    title: "Batakköylü Düğün Salonu",
+    title: "Lokidoor Otomasyon",
     meta: [
       { charset: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#000000" },
       {
         name: "og:title",
-        content: "Batakköylü Düğün Salonu",
+        content: "Lokidoor Otomasyon",
       },
       {
         name: "description",
         content:
-          "Batakköylü Düğün Salonu, tüm cemiyetleriniz için sizlerin hizmetinde.",
+          "Lokidoor Otomasyon ile güçlü çözümler, güvenli alanlar.",
       },
       {
         name: "og:description",
         content:
-          "Batakköylü Düğün Salonu, tüm cemiyetleriniz için sizlerin hizmetinde.",
+          "Lokidoor Otomasyon ile güçlü çözümler, güvenli alanlar.",
       },
       {
         name: "og:image",
@@ -32,7 +32,7 @@ export default {
       {
         name: "keywords",
         content:
-          "sakarya, akyazı, akyazi, düğün, salonu, düğün salonu, düğün, kına, kına gecesi, yemekli, organizasyon, nikah salonu, nikah, nişan, nişan organizasyonu, büyük salon, lüks salon",
+          "",
       },
     ],
     link: [

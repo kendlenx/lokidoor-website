@@ -2,7 +2,7 @@
   <b-navbar class="container is-fixed-top has-background-black">
     <template slot="brand">
       <b-navbar-item class="has-background-black" href="#">
-        <img src="/images/logo.png" alt="Batakköylü Logo" />
+        <img src="/images/logo.png" alt="Lokidoor Logo" />
       </b-navbar-item>
     </template>
 
