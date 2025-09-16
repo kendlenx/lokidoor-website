@@ -332,35 +332,35 @@ export default {
       boxes: [
         {
           title: "Hangar Kapıları",
-          image: "/images/hangar2.jpg",
+          image: "/images/box/hangar2.jpg",
         },
         {
           title: "Shelter Kapıları",
-          image: "/images/shelter.jpg",
+          image: "/images/box/shelter.jpg",
         },
         {
           title: "Blok Yol Bariyerleri",
-          image: "/images/blok.jpeg",
+          image: "/images/box/blok.jpeg",
         },
         {
           title: "Yangın Kapıları",
-          image: "/images/yangın.jpg",
+          image: "/images/box/yangın.jpg",
         },
         {
           title: "Motorlu Kepenkler",
-          image: "/images/kepenk.jpg",
+          image: "/images/box/kepenk.jpg",
         },
         {
           title: "Seksiyonel Kapılar",
-          image: "/images/seksiyonel.jpg",
+          image: "/images/box/seksiyonel.jpg",
         },
         {
           title: "Bomba Tahrikli Kapılar",
-          image: "/images/bomba.jpg",
+          image: "/images/box/bomba.jpg",
         },
         {
           title: "Bariyer Sistemleri",
-          image: "/images/bariyer.jpg",
+          image: "/images/box/bariyer.jpg",
         },
       ],
     };
