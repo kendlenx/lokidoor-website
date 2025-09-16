@@ -2,7 +2,7 @@
   <div class="container">
     <section id="#" class="image-container">
       <img
-        src="/images/salon-featuring.jpg"
+        src="/images/main.png"
         alt="featuring image"
         draggable="false"
       />
@@ -135,7 +135,7 @@ Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza 
             </p>
 
             <small
-              >Bağlarbaşı Mahallesi, Fezaaa Caddesi, Numara 4/A, Keçiören/Ankara</small
+              >Bağlarbaşı Mahallesi, Feza Caddesi, Numara 4/A, Keçiören/Ankara</small
             >
           </div>
 
@@ -331,36 +331,36 @@ export default {
       ],
       boxes: [
         {
-          title: "Hangar ve Shelter Kapıları",
-          image: "/images/box/dugun_organizasyonu.jpg",
+          title: "Hangar Kapıları",
+          image: "/images/hangar2.jpg",
+        },
+        {
+          title: "Shelter Kapıları",
+          image: "/images/shelter.jpg",
         },
         {
           title: "Blok Yol Bariyerleri",
-          image: "/images/box/nisan_organizasyonu.jpg",
+          image: "/images/blok.jpeg",
         },
         {
           title: "Yangın Kapıları",
-          image: "/images/box/kina_gecesi.png",
+          image: "/images/yangın.jpg",
         },
         {
           title: "Motorlu Kepenkler",
-          image: "/images/box/ozel_organizasyonlar.jpg",
+          image: "/images/kepenk.jpg",
         },
         {
           title: "Seksiyonel Kapılar",
-          image: "/images/box/yemekli_organizasyon.png",
+          image: "/images/seksiyonel.jpg",
         },
         {
           title: "Bomba Tahrikli Kapılar",
-          image: "/images/box/nikah_organizasyonu.jpg",
+          image: "/images/bomba.jpg",
         },
         {
           title: "Bariyer Sistemleri",
-          image: "/images/box/dogum_gunu_organizasyonu.jpeg",
-        },
-        {
-          title: "Mağaza Teknis ve Mimari İşler",
-          image: "/images/box/sunnet_organizasyonu.png",
+          image: "/images/bariyer.jpg",
         },
       ],
     };
