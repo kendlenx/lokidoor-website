@@ -1,6 +1,6 @@
 ## Lokidoor Otomasyon
 
-![demo image](/images/)
+![demo image](/images/demo.png)
 
 Lokidoor Otomasyon olarak, endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel hizmetler sunmaktayız. 
 Sunduğumuz başlıca hizmetler aşağıda bilgilerinize sunulmuştur:
