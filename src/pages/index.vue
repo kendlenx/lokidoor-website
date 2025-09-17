@@ -1,11 +1,7 @@
 <template>
   <div class="container">
     <section id="#" class="image-container">
-      <img
-        src="/images/main.png"
-        alt="featuring image"
-        draggable="false"
-      />
+      <img src="/images/main.png" alt="featuring image" draggable="false" />
 
       <div class="scroll-down is-hidden-mobile">
         <svg
@@ -82,18 +78,54 @@
 
         <div class="content">
           <p>
-<strong>Lokidoor Otomasyon</strong> olarak, 2000 yılından itibaren endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel hizmetler sunmaktayız. Yılların verdiği tecrübe ve uzman kadromuz ile projelerinizi en güvenli ve kaliteli şekilde hayata geçiriyoruz.</p>
-<p>Sunduğumuz başlıca hizmetler:</p>
-<ul>
-  <li><strong>Kapı Sistemleri:</strong> Kepenk, fotoselli kapı, otomatik kapılar ve özel çözümler.</li>
-  <li><strong>Elektrik İşleri:</strong> Spot ışıklar, LED aydınlatmalar, elektrik tesisatı ve bakım hizmetleri.</li>
-  <li><strong>Alçı-Boya ve Fayans:</strong> İç ve dış mekan alçı, boya uygulamaları ve fayans yapım/onarımları.</li>
-  <li><strong>Sıhhi Tesisat:</strong> Profesyonel tesisat kurulumu, bakım ve onarım hizmetleri.</li>
-  <li><strong>Mobilya İmalatı ve Montajı:</strong> Özel tasarım mobilyalar, montaj ve onarım.</li>
-  <li><strong>Raf ve Stand Sistemleri:</strong> Üretim, montaj ve onarım hizmetleri.</li>
-</ul>
-<p>Müşteri memnuniyetini esas alan hizmet anlayışımızla, her projemize özel çözümler sunuyoruz. Kullanılan malzemelerimiz yüksek kalite standartlarına uygun olup, işçilik ve güvence konusunda titizlikle çalışıyoruz. Ayrıca, ihtiyaçlarınıza uygun projelendirme ve danışmanlık hizmetlerimizle, size en verimli çözümleri sunmayı hedefliyoruz.</p>
-<p>Geçmişte birçok kurumsal ve endüstriyel projede edindiğimiz deneyim, bizlere güvenilir bir çözüm ortağı olma yetkinliği kazandırmıştır. Detaylı bilgi paylaşımı ve iş birliği talepleriniz için bizimle iletişime geçebilirsiniz; projenize değer katacak çözümleri birlikte geliştirebiliriz.</p>
+            <strong>Lokidoor Otomasyon</strong> olarak, 2000 yılından itibaren
+            endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik
+            işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel
+            hizmetler sunmaktayız. Yılların verdiği tecrübe ve uzman kadromuz
+            ile projelerinizi en güvenli ve kaliteli şekilde hayata geçiriyoruz.
+          </p>
+          <p>Sunduğumuz başlıca hizmetler:</p>
+          <ul>
+            <li>
+              <strong>Kapı Sistemleri:</strong> Kepenk, fotoselli kapı, otomatik
+              kapılar ve özel çözümler.
+            </li>
+            <li>
+              <strong>Elektrik İşleri:</strong> Spot ışıklar, LED aydınlatmalar,
+              elektrik tesisatı ve bakım hizmetleri.
+            </li>
+            <li>
+              <strong>Alçı-Boya ve Fayans:</strong> İç ve dış mekan alçı, boya
+              uygulamaları ve fayans yapım/onarımları.
+            </li>
+            <li>
+              <strong>Sıhhi Tesisat:</strong> Profesyonel tesisat kurulumu,
+              bakım ve onarım hizmetleri.
+            </li>
+            <li>
+              <strong>Mobilya İmalatı ve Montajı:</strong> Özel tasarım
+              mobilyalar, montaj ve onarım.
+            </li>
+            <li>
+              <strong>Raf ve Stand Sistemleri:</strong> Üretim, montaj ve onarım
+              hizmetleri.
+            </li>
+          </ul>
+          <p>
+            Müşteri memnuniyetini esas alan hizmet anlayışımızla, her projemize
+            özel çözümler sunuyoruz. Kullanılan malzemelerimiz yüksek kalite
+            standartlarına uygun olup, işçilik ve güvence konusunda titizlikle
+            çalışıyoruz. Ayrıca, ihtiyaçlarınıza uygun projelendirme ve
+            danışmanlık hizmetlerimizle, size en verimli çözümleri sunmayı
+            hedefliyoruz.
+          </p>
+          <p>
+            Geçmişte birçok kurumsal ve endüstriyel projede edindiğimiz deneyim,
+            bizlere güvenilir bir çözüm ortağı olma yetkinliği kazandırmıştır.
+            Detaylı bilgi paylaşımı ve iş birliği talepleriniz için bizimle
+            iletişime geçebilirsiniz; projenize değer katacak çözümleri birlikte
+            geliştirebiliriz.
+          </p>
         </div>
       </section>
 
@@ -111,8 +143,6 @@
               </span>
             </b-carousel-item>
           </b-carousel>
-
-
         </div>
       </section>
 
@@ -128,7 +158,8 @@
             </p>
 
             <small
-              >Bağlarbaşı Mahallesi, Feza Caddesi, Numara 4/A, Keçiören/Ankara</small
+              >Bağlarbaşı Mahallesi, Feza Caddesi, Numara 4/A,
+              Keçiören/Ankara</small
             >
           </div>
 
@@ -153,38 +184,36 @@
                   >
                 </div>
                 <div class="is-flex">
-                   <b-icon class="mr-2" icon="email-outline"></b-icon>
-                   <a href="mailto:mehmet@lokidoor.com" target="_blank">mehmet@lokidoor.com</a>
+                  <b-icon class="mr-2" icon="email-outline"></b-icon>
+                  <a href="mailto:mehmet@lokidoor.com" target="_blank"
+                    >mehmet@lokidoor.com</a
+                  >
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <GmapMap
-          class="my-6"
-          :center="{ lat: 40.685276, lng: 30.622743 }"
-          :zoom="17"
-          :style="{ width: '100%', height: '300px' }"
-        >
-          <GmapMarker
-            :key="index"
-            v-for="(m, index) in markers"
-            :position="m.position"
-            :clickable="true"
-            :draggable="true"
-            @click="center = m.position"
-          />
-        </GmapMap>
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d764.1872744648759!2d32.878229269653815!3d39.99171202569011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d34d74874102af%3A0x426abf458f520e4!2zQmHEn2xhcmJhxZ_EsSwgRmV6YSBTay4gTm86NiwgMDYzMDAgS2XDp2nDtnJlbi9BbmthcmE!5e0!3m2!1str!2str!4v1758142499959!5m2!1str!2str"
+            width="1330px"
+            height="400px"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
       </section>
     </div>
-
   </div>
 </template>
 
 <style lang="scss" scoped>
 .image-container {
-position: relative;
+  position: relative;
 
   img {
     width: 82%;
