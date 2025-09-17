@@ -151,10 +151,8 @@ Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza 
                   >
                 </div>
                 <div class="is-flex">
-                  <b-icon class="mr-2" icon="instagram"></b-icon>
-                  <a href="https://instagram.com/lokidoor" target="_blank"
-                    >@lokidoor</a
-                  >
+                   <b-icon class="mr-2" icon="email-outline"></b-icon>
+                   <a href="mailto:mehmet@lokidoor.com" target="_blank">mehmet@lokidoor.com</a>
                 </div>
               </div>
             </div>
