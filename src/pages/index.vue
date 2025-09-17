@@ -83,15 +83,14 @@
         <div class="content">
           <p>
 Lokidoor Otomasyon olarak, endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel hizmetler sunmaktayız. 
-Sunduğumuz başlıca hizmetler aşağıda bilgilerinize sunulmuştur:
-Otomatik Kapı(Kepenk,Fotoselli Kapı vb.)
-Elektrik(spot ışıklar,led ışıklar,elektrik tesisatı vb.) 
-Alçı-Boya ve Fayans Yapım ve Onarımı 
-Sıhhı Tesisat
-Mobilya İmalatı ve Montajı 
-Raf ve Stand Yapım onarımı
-Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza özel çözümler sunmaktan memnuniyet duyarız. Detaylı bilgi paylaşımı ve iş birliği talepleriniz için bizimle iletişime geçebilirsiniz.
-          </p>
+Sunduğumuz başlıca hizmetler aşağıda bilgilerinize sunulmuştur:</p>
+<p>Kapı(Kepenk,Fotoselli Kapı vb.)</p>
+<p>Elektrik(spot ışıklar,led ışıklar,elektrik tesisatı vb.)</p>
+<p>Alçı-Boya ve Fayans Yapım ve Onarımı</p>
+<p>Sıhhı Tesisat</p>
+<p>Mobilya İmalatı ve Montajı</p>
+<p>Raf ve Stand Yapım onarımı</p>
+<p>Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza özel çözümler sunmaktan memnuniyet duyarız. Detaylı bilgi paylaşımı ve iş birliği talepleriniz için bizimle iletişime geçebilirsiniz.</p>
         </div>
       </section>
 
