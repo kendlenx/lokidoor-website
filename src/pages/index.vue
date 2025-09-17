@@ -110,23 +110,14 @@ Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza 
             </b-carousel-item>
           </b-carousel>
 
-          <b-carousel :pause-info="false" class="carousel">
-            <b-carousel-item v-for="index in 5" :key="index">
-              <span class="carousel-image">
-                <img
-                  :src="`/images/carousel/image${index + 5}.jpg`"
-                  alt="gallery image"
-                />
-              </span>
-            </b-carousel-item>
-          </b-carousel>
+
         </div>
       </section>
 
       <section class="my-6" id="iletisim">
         <h2 class="menu-label is-size-5">İletişim</h2>
 
-        <div class="columns mb-4">
+        <div class="columns mb-4 fade-in">
           <div class="column content mb-0">
             <p>
               Bizlere yanda gördüğünüz numaralardan ve sosyal mecrâlardan
@@ -188,20 +179,23 @@ Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza 
       </section>
     </div>
 
-    <Footer></Footer>
   </div>
 </template>
 
 <style lang="scss" scoped>
 .image-container {
-  position: relative;
+position: relative;
 
   img {
-    max-height: -webkit-fill-available;
-    width: fit-content;
-    border-bottom-left-radius: 4px;
-    border-bottom-right-radius: 4px;
-    filter: blur(2px);
+    width: 82%;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(0%);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
   }
 
   .image-text {
@@ -234,13 +228,15 @@ Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza 
   justify-content: space-between;
 
   .carousel {
-    width: 50%;
+    object-fit: cover;
+    width: 100%;
+    height: 480px;
   }
 
   img {
     object-fit: cover;
     width: 100%;
-    height: 400px;
+    height: 480px;
   }
 }
 
@@ -344,7 +340,7 @@ export default {
         },
         {
           title: "Yangın Kapıları",
-          image: "/images/box/yangın.jpg",
+          image: "/images/box/yangin.jpg",
         },
         {
           title: "Motorlu Kepenkler",

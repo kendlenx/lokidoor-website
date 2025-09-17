@@ -1,39 +1,22 @@
 <template>
-  <div
-    class="card"
-    :style="{
-      background: `linear-gradient(${card.gradient[0]}, ${card.gradient[1]})`,
-      boxShadow: `0 0 0px 2.5px ${card.gradient[0]}`,
-    }"
-  >
-    <div>
-      <h3 class="title has-text-white">{{ card.title }}</h3>
-      <p class="subtitle has-text-white">{{ card.description }}</p>
+  <div class="feature-card fade-in">
+    <div class="feature-card__inner">
+      <h3 class="title">{{ card.title }}</h3>
+      <p class="desc">{{ card.description }}</p>
     </div>
   </div>
 </template>
 
 <script>
 export default {
-  name: "Card",
-  props: {
-    card: {
-      type: Object,
-      required: true,
-      default: () => {},
-    },
-  },
+  name: "FeatureCard",
+  props: { card: { type: Object, required: true } }
 };
 </script>
 
-<style lang="scss" scoped>
-.card {
-  padding: 2em;
-  height: 200px;
-  border-radius: 4px;
-  color: #ffffff;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+<style scoped lang="scss">
+.feature-card{ background:linear-gradient(180deg, rgba(4,102,255,0.06), rgba(0,182,255,0.02)); border-radius:12px; padding:18px; box-shadow:0 10px 30px rgba(2,6,23,0.06); transition: transform .25s, box-shadow .25s; }
+.feature-card:hover{ transform: translateY(-8px); box-shadow:0 22px 50px rgba(2,6,23,0.12) }
+.title{ font-weight:700; color:#07124b; margin-bottom:8px }
+.desc{ color:#475569 }
 </style>
