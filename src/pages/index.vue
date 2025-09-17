@@ -82,15 +82,18 @@
 
         <div class="content">
           <p>
-Lokidoor Otomasyon olarak, endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel hizmetler sunmaktayız. 
-Sunduğumuz başlıca hizmetler aşağıda bilgilerinize sunulmuştur:</p>
-<p>Kapı(Kepenk,Fotoselli Kapı vb.)</p>
-<p>Elektrik(spot ışıklar,led ışıklar,elektrik tesisatı vb.)</p>
-<p>Alçı-Boya ve Fayans Yapım ve Onarımı</p>
-<p>Sıhhı Tesisat</p>
-<p>Mobilya İmalatı ve Montajı</p>
-<p>Raf ve Stand Yapım onarımı</p>
-<p>Müşteri memnuniyetini esas alan hizmet anlayışımız ile ihtiyaçlarınıza özel çözümler sunmaktan memnuniyet duyarız. Detaylı bilgi paylaşımı ve iş birliği talepleriniz için bizimle iletişime geçebilirsiniz.</p>
+<strong>Lokidoor Otomasyon</strong> olarak, 2000 yılından itibaren endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel hizmetler sunmaktayız. Yılların verdiği tecrübe ve uzman kadromuz ile projelerinizi en güvenli ve kaliteli şekilde hayata geçiriyoruz.</p>
+<p>Sunduğumuz başlıca hizmetler:</p>
+<ul>
+  <li><strong>Kapı Sistemleri:</strong> Kepenk, fotoselli kapı, otomatik kapılar ve özel çözümler.</li>
+  <li><strong>Elektrik İşleri:</strong> Spot ışıklar, LED aydınlatmalar, elektrik tesisatı ve bakım hizmetleri.</li>
+  <li><strong>Alçı-Boya ve Fayans:</strong> İç ve dış mekan alçı, boya uygulamaları ve fayans yapım/onarımları.</li>
+  <li><strong>Sıhhi Tesisat:</strong> Profesyonel tesisat kurulumu, bakım ve onarım hizmetleri.</li>
+  <li><strong>Mobilya İmalatı ve Montajı:</strong> Özel tasarım mobilyalar, montaj ve onarım.</li>
+  <li><strong>Raf ve Stand Sistemleri:</strong> Üretim, montaj ve onarım hizmetleri.</li>
+</ul>
+<p>Müşteri memnuniyetini esas alan hizmet anlayışımızla, her projemize özel çözümler sunuyoruz. Kullanılan malzemelerimiz yüksek kalite standartlarına uygun olup, işçilik ve güvence konusunda titizlikle çalışıyoruz. Ayrıca, ihtiyaçlarınıza uygun projelendirme ve danışmanlık hizmetlerimizle, size en verimli çözümleri sunmayı hedefliyoruz.</p>
+<p>Geçmişte birçok kurumsal ve endüstriyel projede edindiğimiz deneyim, bizlere güvenilir bir çözüm ortağı olma yetkinliği kazandırmıştır. Detaylı bilgi paylaşımı ve iş birliği talepleriniz için bizimle iletişime geçebilirsiniz; projenize değer katacak çözümleri birlikte geliştirebiliriz.</p>
         </div>
       </section>
 
