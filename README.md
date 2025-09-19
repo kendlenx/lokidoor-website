@@ -14,21 +14,6 @@
 
 ---
 
-## 🏢 Hakkımızda
-
-**Lokidoor Otomasyon** olarak, 2000 yılından itibaren endüstriyel ve kurumsal alanlarda ihtiyaç duyulan çeşitli teknik işlerin üretimi, montajı, bakımı ve onarımı alanlarında profesyonel hizmetler sunmaktayız.
-
-### 🛠️ Hizmetlerimiz
-
-- 🚪 **Otomatik Kapı Sistemleri** - Kepenk, fotoselli kapı, otomatik kapılar
-- ⚡ **Elektrik İşleri** - Spot ışıklar, LED aydınlatma, elektrik tesisatı
-- 🎨 **Alçı-Boya ve Fayans** - Yapım ve onarım hizmetleri
-- 🔧 **Sıhhi Tesisat** - Profesyonel tesisat kurulumu ve bakımı
-- 🪑 **Mobilya İmalatı** - Özel tasarım mobilya üretimi ve montajı
-- 📦 **Raf ve Stand Sistemleri** - Üretim, montaj ve onarım
-
----
-
 ## ✨ Website Özellikleri
 
 ### 🎨 **Modern UI/UX**
