@@ -104,55 +104,12 @@ export default {
       { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16x16.png" },
     ],
     script: [
-      // Google Analytics 4 - Replace 'G-XXXXXXXXXX' with your actual Measurement ID
+      // Google Analytics 4 - External script load
       {
         async: true,
         src: 'https://www.googletagmanager.com/gtag/js?id=G-S5RTF05F41'
-      },
-      {
-        innerHTML: `
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-S5RTF05F41', {
-            page_title: document.title,
-            page_location: window.location.href,
-            custom_map: {
-              'custom_parameter_1': 'service_interest',
-              'custom_parameter_2': 'contact_method',
-              'custom_parameter_3': 'business_type',
-              'custom_parameter_4': 'service_area'
-            },
-            // Enhanced measurement features
-            enhanced_measurement: {
-              scroll: true,
-              outbound_clicks: true,
-              site_search: true,
-              video_engagement: true,
-              file_download: true
-            }
-          });
-        `,
-        type: 'text/javascript',
-        charset: 'utf-8'
-      },
-      
-      // Google Tag Manager - Replace 'GTM-XXXXXXX' with your actual Container ID
-      {
-        innerHTML: `
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-T9FZ3K2P');
-        `,
-        type: 'text/javascript',
-        charset: 'utf-8'
       }
-    ],
-    __dangerouslyDisableSanitizersByTagID: {
-      'gtag-inline-script': ['innerHTML']
-    }
+    ]
   },
   css: ["@/stylesheets/root.sass"],
   plugins: [
@@ -164,6 +121,10 @@ export default {
       mode: "client",
       src: "@/plugins/gtm.js",
     },
+    {
+      mode: "client",
+      src: "@/plugins/google-analytics.js",
+    },
   ],
   env: {
     GOOGLE_API_KEY: process.env.GOOGLE_API_KEY,
@@ -171,6 +132,11 @@ export default {
   components: true,
   modules: ["nuxt-buefy"],
   buildModules: [["@nuxtjs/dotenv", { path: resolve("./") }]],
+  
+  // Server middleware to serve static files
+  serverMiddleware: [
+    resolve(__dirname, 'server-middleware/static-files.js')
+  ],
   
   // Performance optimizations
   render: {
@@ -180,6 +146,7 @@ export default {
       }
     }
   },
+  
   
   // Build optimization
   build: {
