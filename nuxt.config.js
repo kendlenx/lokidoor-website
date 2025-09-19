@@ -143,6 +143,26 @@ export default {
   },
   
   
+  // Generate configuration for static deployment
+  generate: {
+    fallback: true, // Enable SPA fallback for dynamic routes
+    routes: [
+      '/',
+      '/hizmetler/hangar-kapilari',
+      '/hizmetler/shelter-kapilari',
+      '/hizmetler/blok-yol-bariyerleri',
+      '/hizmetler/yangin-kapilari',
+      '/hizmetler/motorlu-kepenkler',
+      '/hizmetler/seksiyonel-kapilar',
+      '/hizmetler/bomba-tahrikli-kapilar',
+      '/hizmetler/bariyer-sistemleri',
+      '/hizmetler/otomatik-kapi',
+      '/hizmetler/kepenk-sistemleri',
+      '/ankara-otomasyon',
+      '/kecioren-otomasyon'
+    ]
+  },
+  
   // Build optimization
   build: {
     // Optimize CSS extraction

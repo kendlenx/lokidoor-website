@@ -1,7 +1,36 @@
 [build]
-  command = "yarn generate"
+  command = "npm run generate"
   publish = "dist"
 
 [build.environment]
   NODE_ENV = "production"
   NODE_VERSION = "20"
+
+[[redirects]]
+  # Handle SPA routing - all routes go to index.html
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  # Apply security headers to all pages
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  # Proper headers for sitemap
+  for = "/sitemap.xml"
+  [headers.values]
+    Content-Type = "application/xml"
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  # Proper headers for robots.txt
+  for = "/robots.txt"
+  [headers.values]
+    Content-Type = "text/plain"
+    Cache-Control = "public, max-age=3600"
