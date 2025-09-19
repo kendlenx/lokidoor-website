@@ -85,13 +85,11 @@ export default {
       
       // Microsoft
       { name: "msapplication-TileColor", content: "#0466ff" },
-      { name: "msapplication-config", content: "/browserconfig.xml" },
       
       // Google Search Console Verification - Replace with actual verification code
       { name: "google-site-verification", content: "EfqNz33Xphs_kN_7heCGYW2hjd6ZDXDTOT82R7FnsfA" }
     ],
     link: [
-      { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
       { rel: "canonical", href: "https://www.lokidoor.com" },
       { rel: "alternate", hreflang: "tr", href: "https://www.lokidoor.com" },
       { rel: "alternate", hreflang: "x-default", href: "https://www.lokidoor.com" },
@@ -99,9 +97,6 @@ export default {
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: true },
       { rel: "sitemap", type: "application/xml", href: "/sitemap.xml" },
       { rel: "manifest", href: "/manifest.json" },
-      { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
-      { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32x32.png" },
-      { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16x16.png" },
     ],
     script: [
       // Google Analytics 4 - External script load

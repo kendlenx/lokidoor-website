@@ -11,26 +11,7 @@
   "dir": "ltr",
   "scope": "/",
   "categories": ["business", "construction", "automation"],
-  "icons": [
-    {
-      "src": "/android-chrome-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/apple-touch-icon.png",
-      "sizes": "180x180",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ],
+  "icons": [],
   "screenshots": [
     {
       "src": "/images/screenshot-desktop.png",
@@ -45,42 +26,5 @@
       "form_factor": "narrow"
     }
   ],
-  "shortcuts": [
-    {
-      "name": "İletişim",
-      "short_name": "İletişim",
-      "description": "Bize ulaşın",
-      "url": "/#iletisim",
-      "icons": [
-        {
-          "src": "/icons/contact.png",
-          "sizes": "96x96"
-        }
-      ]
-    },
-    {
-      "name": "Hizmetlerimiz",
-      "short_name": "Hizmetler",
-      "description": "Sunduğumuz hizmetler",
-      "url": "/#hizmetlerimiz",
-      "icons": [
-        {
-          "src": "/icons/services.png",
-          "sizes": "96x96"
-        }
-      ]
-    },
-    {
-      "name": "Hemen Ara",
-      "short_name": "Ara",
-      "description": "0553 186 91 46",
-      "url": "tel:+905531869146",
-      "icons": [
-        {
-          "src": "/icons/phone.png",
-          "sizes": "96x96"
-        }
-      ]
-    }
-  ]
+  "shortcuts": []
 }
