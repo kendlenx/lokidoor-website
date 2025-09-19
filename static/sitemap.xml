@@ -12,7 +12,7 @@
     <mobile:mobile/>
   </url>
   
-  <!-- Hizmet sayfaları - detaylı -->
+  <!-- Hizmet sayfalari -->
   <url>
     <loc>https://www.lokidoor.com/hizmetler/hangar-kapilari</loc>
     <lastmod>2025-09-19</lastmod>
@@ -77,7 +77,7 @@
     <mobile:mobile/>
   </url>
   
-  <!-- Ek Önemli Sayfalar -->
+  <!-- Onemli sayfalar -->
   <url>
     <loc>https://www.lokidoor.com/hizmetler/otomatik-kapi</loc>
     <lastmod>2025-09-19</lastmod>
