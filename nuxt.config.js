@@ -143,6 +143,11 @@ export default {
   },
   
   
+  // Static file configuration
+  static: {
+    prefix: false
+  },
+  
   // Generate configuration for static deployment
   generate: {
     fallback: true, // Enable SPA fallback for dynamic routes
@@ -160,7 +165,16 @@ export default {
       '/hizmetler/kepenk-sistemleri',
       '/ankara-otomasyon',
       '/kecioren-otomasyon'
-    ]
+    ],
+    // Ensure static files are copied
+    exclude: [],
+    // Copy static files during generate
+    staticAssets: {
+      base: '/static',
+      versionBase: '_nuxt',
+      dir: 'static',
+      version: false
+    }
   },
   
   // Build optimization

@@ -11,7 +11,8 @@
     "dev": "nuxt",
     "build": "nuxt build",
     "start": "nuxt start",
-    "generate": "nuxt generate"
+    "generate": "nuxt generate && node scripts/copy-static-files.js",
+    "copy-static": "node scripts/copy-static-files.js"
   },
   "dependencies": {
     "@nuxtjs/dotenv": "^1.4.1",
