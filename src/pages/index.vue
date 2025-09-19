@@ -1,5 +1,7 @@
 <template>
   <div class="container">
+    <!-- JSON-LD Structured Data for SEO -->
+    <JsonLdSchema />
     <section id="#" class="image-container">
       <img src="/images/main.png" alt="featuring image" draggable="false" />
 
@@ -57,7 +59,7 @@
       </section>
       
       <section class="my-6">
-        <h2 class="menu-label is-size-5">Neden biz?</h2>
+        <h2 class="menu-label is-size-5">Neden Lokidoor Otomasyon'u Seçmelisiniz?</h2>
 
         <div class="columns is-marginless my-4 is-multiline">
           <Card
@@ -1085,7 +1087,12 @@
 </style>
 
 <script>
+import JsonLdSchema from '~/components/JsonLdSchema.vue'
+
 export default {
+  components: {
+    JsonLdSchema
+  },
   data() {
     return {
       currentText: '',
@@ -1118,11 +1125,11 @@ export default {
           suffix: '%'
         },
         {
-          number: 24,
+          number: 7,
           displayValue: 0,
-          label: 'Saat Teknik Destek',
+          label: 'Teknik Destek',
           icon: 'phone-clock',
-          suffix: '/7'
+          suffix: '/24'
         }
       ],
       statsAnimated: false,

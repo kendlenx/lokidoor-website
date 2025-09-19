@@ -1,0 +1,86 @@
+{
+  "name": "Lokidoor Otomasyon",
+  "short_name": "Lokidoor",
+  "description": "Ankara'da otomatik kapı, kepenk, bariyer sistemleri kurulumu ve bakımı. 23+ yıl tecrübe, 7/24 hizmet.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0466ff",
+  "orientation": "portrait-primary",
+  "lang": "tr",
+  "dir": "ltr",
+  "scope": "/",
+  "categories": ["business", "construction", "automation"],
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/images/screenshot-mobile.png", 
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "İletişim",
+      "short_name": "İletişim",
+      "description": "Bize ulaşın",
+      "url": "/#iletisim",
+      "icons": [
+        {
+          "src": "/icons/contact.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Hizmetlerimiz",
+      "short_name": "Hizmetler",
+      "description": "Sunduğumuz hizmetler",
+      "url": "/#hizmetlerimiz",
+      "icons": [
+        {
+          "src": "/icons/services.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Hemen Ara",
+      "short_name": "Ara",
+      "description": "0553 186 91 46",
+      "url": "tel:+905531869146",
+      "icons": [
+        {
+          "src": "/icons/phone.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
