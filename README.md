@@ -30,7 +30,6 @@
 ---
 
 ## ✨ Website Özellikleri
-
 ### 🎨 **Modern UI/UX**
 - **Glassmorphism Effects** - Modern cam efekti tasarım
 - **Gradient Animations** - Dinamik renk geçişleri
@@ -158,7 +157,6 @@ lokidoor-website/
 ```
 
 ---
-
 ## 🎨 Design System
 
 ### **Color Palette**
