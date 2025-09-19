@@ -88,7 +88,7 @@ export default {
       { name: "msapplication-config", content: "/browserconfig.xml" },
       
       // Google Search Console Verification - Replace with actual verification code
-      { name: "google-site-verification", content: "YOUR_GSC_VERIFICATION_CODE_HERE" }
+      { name: "google-site-verification", content: "EfqNz33Xphs_kN_7heCGYW2hjd6ZDXDTOT82R7FnsfA" }
     ],
     link: [
       { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
@@ -112,14 +112,14 @@ export default {
       // Google Analytics 4 - Replace 'G-XXXXXXXXXX' with your actual Measurement ID
       {
         async: true,
-        src: 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'
+        src: 'https://www.googletagmanager.com/gtag/js?id=G-S5RTF05F41'
       },
       {
         innerHTML: `
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-XXXXXXXXXX', {
+          gtag('config', 'G-S5RTF05F41', {
             page_title: document.title,
             page_location: window.location.href,
             custom_map: {
@@ -129,7 +129,7 @@ export default {
           });
           
           // Enhanced E-commerce for Lokidoor
-          gtag('config', 'G-XXXXXXXXXX', {
+          gtag('config', 'G-S5RTF05F41', {
             custom_map: {
               'custom_parameter_1': 'business_type',
               'custom_parameter_2': 'service_area'
