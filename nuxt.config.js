@@ -97,11 +97,6 @@ export default {
       { rel: "alternate", hreflang: "x-default", href: "https://www.lokidoor.com" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: true },
-      {
-        rel: "stylesheet",
-        href:
-          "https://fonts.googleapis.com/css2?family=Lexend+Deca&display=swap",
-      },
       { rel: "sitemap", type: "application/xml", href: "/sitemap.xml" },
       { rel: "manifest", href: "/manifest.json" },
       { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
@@ -124,15 +119,17 @@ export default {
             page_location: window.location.href,
             custom_map: {
               'custom_parameter_1': 'service_interest',
-              'custom_parameter_2': 'contact_method'
-            }
-          });
-          
-          // Enhanced E-commerce for Lokidoor
-          gtag('config', 'G-S5RTF05F41', {
-            custom_map: {
-              'custom_parameter_1': 'business_type',
-              'custom_parameter_2': 'service_area'
+              'custom_parameter_2': 'contact_method',
+              'custom_parameter_3': 'business_type',
+              'custom_parameter_4': 'service_area'
+            },
+            // Enhanced measurement features
+            enhanced_measurement: {
+              scroll: true,
+              outbound_clicks: true,
+              site_search: true,
+              video_engagement: true,
+              file_download: true
             }
           });
         `,
@@ -147,7 +144,7 @@ export default {
           new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
           j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-XXXXXXX');
+          })(window,document,'script','dataLayer','GTM-T9FZ3K2P');
         `,
         type: 'text/javascript',
         charset: 'utf-8'
@@ -174,4 +171,41 @@ export default {
   components: true,
   modules: ["nuxt-buefy"],
   buildModules: [["@nuxtjs/dotenv", { path: resolve("./") }]],
+  
+  // Performance optimizations
+  render: {
+    bundleRenderer: {
+      shouldPreload: (file, type) => {
+        return ['script', 'style', 'font'].includes(type)
+      }
+    }
+  },
+  
+  // Build optimization
+  build: {
+    // Optimize CSS extraction
+    extractCSS: process.env.NODE_ENV === 'production',
+    
+    // Code splitting
+    splitChunks: {
+      layouts: true,
+      pages: true,
+      commons: true
+    },
+    
+    // Minimize and compress
+    html: {
+      minify: {
+        collapseBooleanAttributes: true,
+        decodeEntities: true,
+        minifyCSS: true,
+        minifyJS: true,
+        processConditionalComments: true,
+        removeEmptyAttributes: true,
+        removeRedundantAttributes: true,
+        trimCustomFragments: true,
+        useShortDoctype: true
+      }
+    }
+  },
 };

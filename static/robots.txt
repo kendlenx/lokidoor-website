@@ -43,5 +43,17 @@ Allow: /*.webp
 # Sitemap location
 Sitemap: https://www.lokidoor.com/sitemap.xml
 
+# Host preference
+Host: www.lokidoor.com
+
 # Crawl delay (optional)
 Crawl-delay: 1
+
+# Google Search Console verification
+# google-site-verification: EfqNz33Xphs_kN_7heCGYW2hjd6ZDXDTOT82R7FnsfA
+
+# Allow RSS/XML feeds
+Allow: /*.xml
+Allow: /sitemap*.xml
+Allow: /rss.xml
+Allow: /feed.xml

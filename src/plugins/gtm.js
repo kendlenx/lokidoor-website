@@ -1,23 +1,51 @@
 // Google Tag Manager Plugin for Enhanced Analytics
 
-export default ({ $gtm, route }) => {
-  // GTM Enhanced E-commerce and Event Tracking for Lokidoor
+export default ({ route }) => {
+  // Only run on client side
+  if (!process.client) return
+  
+  // Initialize dataLayer if not exists
+  window.dataLayer = window.dataLayer || []
+  
+  // Safe GTM push function
+  const gtmPush = (data) => {
+    try {
+      window.dataLayer.push(data)
+    } catch (error) {
+      console.warn('GTM tracking error:', error)
+    }
+  }
 
-  // Track page views with custom data
-  $gtm.push({
-    event: 'page_view',
-    page_title: document.title,
-    page_location: window.location.href,
-    page_path: route.path,
-    // Custom business data
-    business_type: 'automation_services',
-    service_area: 'ankara',
-    operating_hours: '24/7'
-  })
+  // Track page views with custom data (only after DOM is ready)
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => {
+      gtmPush({
+        event: 'page_view',
+        page_title: document.title,
+        page_location: window.location.href,
+        page_path: route.path,
+        // Custom business data
+        business_type: 'automation_services',
+        service_area: 'ankara',
+        operating_hours: '24/7'
+      })
+    })
+  } else {
+    gtmPush({
+      event: 'page_view',
+      page_title: document.title,
+      page_location: window.location.href,
+      page_path: route.path,
+      // Custom business data
+      business_type: 'automation_services',
+      service_area: 'ankara',
+      operating_hours: '24/7'
+    })
+  }
 
   // Track contact interactions
   const trackContact = (method, phone = null) => {
-    $gtm.push({
+    gtmPush({
       event: 'contact_interaction',
       contact_method: method,
       phone_number: phone,
@@ -27,7 +55,7 @@ export default ({ $gtm, route }) => {
 
   // Track service interest
   const trackServiceInterest = (serviceName) => {
-    $gtm.push({
+    gtmPush({
       event: 'service_interest',
       service_name: serviceName,
       service_category: getServiceCategory(serviceName)
@@ -36,7 +64,7 @@ export default ({ $gtm, route }) => {
 
   // Track quote requests
   const trackQuoteRequest = (service = 'general') => {
-    $gtm.push({
+    gtmPush({
       event: 'quote_request',
       service_type: service,
       lead_source: 'website',
@@ -46,7 +74,7 @@ export default ({ $gtm, route }) => {
 
   // Track business hours display
   const trackBusinessHours = () => {
-    $gtm.push({
+    gtmPush({
       event: 'business_info_view',
       info_type: 'operating_hours',
       availability: '24/7',
@@ -70,66 +98,64 @@ export default ({ $gtm, route }) => {
   }
 
   // Make functions globally available
-  if (process.client) {
-    window.$lokidoorTracking = {
-      trackContact,
-      trackServiceInterest,
-      trackQuoteRequest,
-      trackBusinessHours
-    }
-
-    // Auto-track phone number clicks
-    document.addEventListener('click', (e) => {
-      const target = e.target.closest('a[href^="tel:"]')
-      if (target) {
-        const phone = target.href.replace('tel:', '')
-        trackContact('phone_call', phone)
-      }
-    })
-
-    // Auto-track WhatsApp clicks
-    document.addEventListener('click', (e) => {
-      const target = e.target.closest('a[href*="wa.me"]')
-      if (target) {
-        trackContact('whatsapp', '905531869146')
-      }
-    })
-
-    // Auto-track email clicks
-    document.addEventListener('click', (e) => {
-      const target = e.target.closest('a[href^="mailto:"]')
-      if (target) {
-        trackContact('email', target.href.replace('mailto:', ''))
-      }
-    })
-
-    // Track scroll depth for engagement
-    let maxScroll = 0
-    window.addEventListener('scroll', () => {
-      const scrollPercent = Math.round((window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100)
-      
-      if (scrollPercent > maxScroll && scrollPercent % 25 === 0) {
-        maxScroll = scrollPercent
-        $gtm.push({
-          event: 'scroll_depth',
-          scroll_percent: scrollPercent,
-          page_path: route.path
-        })
-      }
-    })
-
-    // Track time on page
-    const startTime = Date.now()
-    window.addEventListener('beforeunload', () => {
-      const timeOnPage = Math.round((Date.now() - startTime) / 1000)
-      if (timeOnPage > 10) { // Only track if more than 10 seconds
-        $gtm.push({
-          event: 'time_on_page',
-          duration_seconds: timeOnPage,
-          page_path: route.path,
-          engagement_level: timeOnPage > 60 ? 'high' : timeOnPage > 30 ? 'medium' : 'low'
-        })
-      }
-    })
+  window.$lokidoorTracking = {
+    trackContact,
+    trackServiceInterest,
+    trackQuoteRequest,
+    trackBusinessHours
   }
+
+  // Auto-track phone number clicks
+  document.addEventListener('click', (e) => {
+    const target = e.target.closest('a[href^="tel:"]')
+    if (target) {
+      const phone = target.href.replace('tel:', '')
+      trackContact('phone_call', phone)
+    }
+  })
+
+  // Auto-track WhatsApp clicks
+  document.addEventListener('click', (e) => {
+    const target = e.target.closest('a[href*="wa.me"]')
+    if (target) {
+      trackContact('whatsapp', '905531869146')
+    }
+  })
+
+  // Auto-track email clicks
+  document.addEventListener('click', (e) => {
+    const target = e.target.closest('a[href^="mailto:"]')
+    if (target) {
+      trackContact('email', target.href.replace('mailto:', ''))
+    }
+  })
+
+  // Track scroll depth for engagement
+  let maxScroll = 0
+  window.addEventListener('scroll', () => {
+    const scrollPercent = Math.round((window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100)
+    
+    if (scrollPercent > maxScroll && scrollPercent % 25 === 0) {
+      maxScroll = scrollPercent
+      gtmPush({
+        event: 'scroll_depth',
+        scroll_percent: scrollPercent,
+        page_path: route.path
+      })
+    }
+  })
+
+  // Track time on page
+  const startTime = Date.now()
+  window.addEventListener('beforeunload', () => {
+    const timeOnPage = Math.round((Date.now() - startTime) / 1000)
+    if (timeOnPage > 10) { // Only track if more than 10 seconds
+      gtmPush({
+        event: 'time_on_page',
+        duration_seconds: timeOnPage,
+        page_path: route.path,
+        engagement_level: timeOnPage > 60 ? 'high' : timeOnPage > 30 ? 'medium' : 'low'
+      })
+    }
+  })
 }
