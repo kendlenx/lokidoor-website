@@ -132,33 +132,6 @@ yarn generate
 
 ---
 
-## 📁 Proje Yapısı
-
-```
-lokidoor-website/
-├── 📂 src/
-│   ├── 📂 components/        # Vue components
-│   │   ├── navbar.vue       # Glassmorphism navbar
-│   │   ├── card.vue         # Service cards
-│   │   ├── box.vue          # Feature boxes
-│   │   └── footer.vue       # Site footer
-│   ├── 📂 layouts/          # Layout templates
-│   │   └── default.vue      # Main layout
-│   ├── 📂 pages/            # Route pages
-│   │   └── index.vue        # Homepage
-│   ├── 📂 plugins/          # Nuxt plugins
-│   │   └── maps.js          # Google Maps
-│   ├── 📂 static/           # Static assets
-│   │   └── 📂 images/       # Image assets
-│   └── 📂 stylesheets/      # SCSS files
-│       └── root.sass        # Main styles
-├── 📄 nuxt.config.js        # Nuxt configuration
-├── 📄 package.json          # Dependencies
-└── 📄 README.md             # Bu dosya
-```
-
----
-
 ## 🎨 Design System
 
 ### **Color Palette**
@@ -194,30 +167,10 @@ $text-secondary: #374151;
 - ✅ **Core Web Vitals:** Optimized
 - ✅ **First Contentful Paint:** < 1.5s
 - ✅ **Mobile-friendly:** 100%
-- ✅ **SEO Ready:** Meta tags & structured data
-
----
-
-## 🤝 Katkıda Bulunma
-
-1. Fork this repository
-2. Create feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
----
-
-## 📞 İletişim
-
-- 🌐 **Website:** [lokidoor.com](https://lokidoor.com)
-- 📧 **Email:** mehmet@lokidoor.com
-- 📱 **WhatsApp:** [+90 553 186 91 46](https://api.whatsapp.com/send?phone=905531869146)
-- 📍 **Adres:** Bağlarbaşı Mahallesi, Feza Caddesi, No: 4/A, Keçiören/Ankara
 
 ---
 
 <div align="center">
-  <p><strong>Made with ❤️ for Lokidoor Otomasyon</strong></p>
+  <p><strong>Made with ❤️ for Kendlenx</strong></p>
   <p><em>Modern web technologies & exceptional user experience</em></p>
 </div>
