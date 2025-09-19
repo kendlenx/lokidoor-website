@@ -2,7 +2,7 @@
   <nuxt-link to="#iletisim">
     <div class="service-box fade-in">
       <div class="service-box__media">
-        <img :src="box.image" :alt="box.title" draggable="false" />
+        <img :src="box.image" :alt="box.title" draggable="false" loading="lazy" />
       </div>
       <div class="service-box__body">
         <h3 class="service-box__title">{{ box.title }}</h3>
@@ -31,6 +31,16 @@ a {
   text-decoration: none;
   display: block;
   height: 100%;
+  border-radius: 12px;
+  
+  &:focus {
+    outline: 2px solid #0466ff;
+    outline-offset: 2px;
+  }
+  
+  &:focus:not(:focus-visible) {
+    outline: none;
+  }
 }
 
 .service-box {

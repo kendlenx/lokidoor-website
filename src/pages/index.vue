@@ -363,9 +363,11 @@
       padding: 0 1rem;
       
       h1 {
-        font-size: 1.8rem !important;
+        font-size: clamp(1.4rem, 4vw, 1.8rem) !important;
         line-height: 1.2;
         margin-bottom: 0.5rem;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
         
         &.typing-title {
           flex-direction: column;
@@ -374,8 +376,10 @@
       }
       
       p {
-        font-size: 1rem !important;
+        font-size: clamp(0.85rem, 3vw, 1rem) !important;
         line-height: 1.4;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
       }
     }
   }
@@ -650,11 +654,15 @@ export default {
       }
     },
     scrollToTop() {
-      // Add micro animation
+      // Add micro animation with null check
       const fab = document.querySelector('.fab')
       if (fab) {
         fab.classList.add('micro-glow')
-        setTimeout(() => fab.classList.remove('micro-glow'), 1500)
+        setTimeout(() => {
+          if (fab && fab.classList) {
+            fab.classList.remove('micro-glow')
+          }
+        }, 1500)
       }
       
       window.scrollTo({
@@ -663,9 +671,13 @@ export default {
       })
     },
     addMicroAnimation(element, animationType) {
-      if (element) {
+      if (element && element.classList) {
         element.classList.add(animationType)
-        setTimeout(() => element.classList.remove(animationType), 600)
+        setTimeout(() => {
+          if (element && element.classList) {
+            element.classList.remove(animationType)
+          }
+        }, 600)
       }
     },
     triggerProgressMilestone() {
