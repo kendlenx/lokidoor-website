@@ -87,8 +87,8 @@ export default {
       { name: "msapplication-TileColor", content: "#0466ff" },
       { name: "msapplication-config", content: "/browserconfig.xml" },
       
-      // Google Search Console Verification
-      { name: "google-site-verification", content: "GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE" }
+      // Google Search Console Verification - Replace with actual verification code
+      { name: "google-site-verification", content: "YOUR_GSC_VERIFICATION_CODE_HERE" }
     ],
     link: [
       { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
@@ -109,19 +109,45 @@ export default {
       { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16x16.png" },
     ],
     script: [
+      // Google Analytics 4 - Replace 'G-XXXXXXXXXX' with your actual Measurement ID
       {
         async: true,
-        src: 'https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID'
+        src: 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'
       },
       {
         innerHTML: `
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'GA_MEASUREMENT_ID', {
+          gtag('config', 'G-XXXXXXXXXX', {
             page_title: document.title,
-            page_location: window.location.href
+            page_location: window.location.href,
+            custom_map: {
+              'custom_parameter_1': 'service_interest',
+              'custom_parameter_2': 'contact_method'
+            }
           });
+          
+          // Enhanced E-commerce for Lokidoor
+          gtag('config', 'G-XXXXXXXXXX', {
+            custom_map: {
+              'custom_parameter_1': 'business_type',
+              'custom_parameter_2': 'service_area'
+            }
+          });
+        `,
+        type: 'text/javascript',
+        charset: 'utf-8'
+      },
+      
+      // Google Tag Manager - Replace 'GTM-XXXXXXX' with your actual Container ID
+      {
+        innerHTML: `
+          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-XXXXXXX');
         `,
         type: 'text/javascript',
         charset: 'utf-8'
@@ -136,6 +162,10 @@ export default {
     {
       mode: "client",
       src: "@/plugins/maps.js",
+    },
+    {
+      mode: "client",
+      src: "@/plugins/gtm.js",
     },
   ],
   env: {
