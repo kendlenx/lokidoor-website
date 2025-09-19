@@ -59,7 +59,7 @@
       </section>
       
       <section class="my-6">
-        <h2 class="menu-label is-size-5">Neden Lokidoor Otomasyon'u Seçmelisiniz?</h2>
+        <h2 class="menu-label is-size-5">Neden biz?</h2>
 
         <div class="columns is-marginless my-4 is-multiline">
           <Card
