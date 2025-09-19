@@ -1,9 +1,6 @@
-# Netlify redirects for Nuxt.js SPA routing
-# All routes should be handled by the SPA
+# Static files first - serve directly without SPA routing
+/sitemap.xml /sitemap.xml 200!
+/robots.txt /robots.txt 200!
 
-# Handle sitemap and robots.txt properly
-/sitemap.xml /sitemap.xml 200
-/robots.txt /robots.txt 200
-
-# Handle all other routes with SPA fallback
+# SPA routing for all other paths
 /*    /index.html   200

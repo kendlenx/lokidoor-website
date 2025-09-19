@@ -7,7 +7,20 @@
   NODE_VERSION = "20"
 
 [[redirects]]
-  # Handle SPA routing - all routes go to index.html
+  # Serve static files directly without SPA routing
+  from = "/sitemap.xml"
+  to = "/sitemap.xml"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/robots.txt"
+  to = "/robots.txt"
+  status = 200
+  force = true
+
+[[redirects]]
+  # Handle SPA routing - all other routes go to index.html
   from = "/*"
   to = "/index.html"
   status = 200
