@@ -134,8 +134,22 @@ export default {
 }
 
 .nav-toggle {
-  width:44px; height:36px; border:0; background:transparent; display:flex; flex-direction:column; justify-content:space-around; cursor:pointer;
-  border-radius: 8px; transition: all 0.2s ease;
+  width: 44px; 
+  height: 36px; 
+  border: 0; 
+  background: transparent; 
+  cursor: pointer;
+  border-radius: 8px; 
+  transition: all 0.2s ease;
+  
+  // Mobile: always show hamburger
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  
+  @media(max-width:900px) {
+    display: flex !important;
+  }
   
   &:focus {
     outline: 2px solid #0466ff;
@@ -152,15 +166,33 @@ export default {
     transform: scale(1.05);
   }
   
-  span{ display:block; height:3px; border-radius:3px; background:#07124b; transition: all .28s ease }
+  span{ 
+    display: block; 
+    height: 3px; 
+    border-radius: 3px; 
+    background: #07124b; 
+    transition: all .28s ease;
+  }
+  
   &.open span:nth-child(1){ transform: translateY(10px) rotate(45deg) }
   &.open span:nth-child(2){ opacity:0 }
   &.open span:nth-child(3){ transform: translateY(-10px) rotate(-45deg) }
-  @media(min-width:901px){ display:none }
 }
 
 .site-nav {
-  display:flex; gap:20px; align-items:center;
+  display: flex; 
+  gap: 20px; 
+  align-items: center;
+  
+  // Desktop: show normal menu
+  @media(min-width:901px) {
+    display: flex;
+  }
+  
+  // Mobile: hide unless opened
+  @media(max-width:900px) {
+    display: none;
+  }
   
   a{ 
     color:#07124b; 
@@ -236,6 +268,7 @@ export default {
   }
 
   @media(max-width:900px){
+    display: flex !important; // Force display for mobile
     position:fixed; top:calc(var(--navbar-height, 80px) + 6px); right:18px; width:calc(100% - 36px); max-width:340px; 
     max-height:calc(100vh - var(--navbar-height, 80px) - 50px);
     background: linear-gradient(180deg,rgba(255,255,255,0.95), rgba(247,251,255,0.95));
