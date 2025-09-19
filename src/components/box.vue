@@ -107,28 +107,44 @@ a {
   transform: scale(1.04);
 }
 
-/* Mobile responsive */
+/* Mobile responsive - Optimized for 2-column grid */
 @media screen and (max-width: 768px) {
   .service-box {
-    min-height: 180px;
+    min-height: 200px;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(15,23,42,0.08);
   }
   
   .service-box__media {
     height: 120px;
+    border-radius: 16px 16px 0 0;
   }
   
   .service-box__body {
-    padding: 10px 8px;
+    padding: 12px 10px 14px 10px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
   
   .service-box__title {
-    font-size: 0.85rem;
-    line-height: 1.2;
+    font-size: 0.9rem;
+    line-height: 1.25;
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+    padding: 0 4px;
   }
   
-  /* Reduce hover effects on mobile */
+  /* Reduce hover effects on mobile but keep them nice */
   .service-box:hover {
-    transform: translateY(-4px);
+    transform: translateY(-6px);
+    box-shadow: 0 8px 32px rgba(15,23,42,0.12);
+  }
+  
+  .service-box:hover img {
+    transform: scale(1.05);
   }
 }
 
@@ -143,6 +159,30 @@ a {
   
   .service-box__title {
     font-size: 0.9rem;
+  }
+}
+
+/* Extra small screens (iPhone SE, etc.) */
+@media screen and (max-width: 375px) {
+  .service-box {
+    min-height: 180px;
+    border-radius: 12px;
+  }
+  
+  .service-box__media {
+    height: 100px;
+    border-radius: 12px 12px 0 0;
+  }
+  
+  .service-box__body {
+    padding: 8px 6px 10px 6px;
+    min-height: 80px;
+  }
+  
+  .service-box__title {
+    font-size: 0.8rem;
+    line-height: 1.2;
+    font-weight: 600;
   }
 }
 </style>

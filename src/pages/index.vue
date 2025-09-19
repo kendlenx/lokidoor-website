@@ -397,18 +397,31 @@
     }
   }
 
-  /* Services grid mobile */
+  /* Services grid mobile - Optimized 2x4 layout */
   .columns.is-justify-content-space-between {
     margin: 0 !important;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.75rem;
     
     .column.is-one-quarter {
-      width: 48% !important;
+      width: calc(50% - 0.375rem) !important;
       flex: none !important;
-      margin-bottom: 1rem;
-      padding: 0.25rem !important;
+      margin-bottom: 0.75rem;
+      padding: 0 !important;
       
       &.pr-2 {
-        padding-right: 0.25rem !important;
+        padding: 0 !important;
+      }
+      
+      &.pb-2 {
+        margin-bottom: 0.75rem;
+      }
+      
+      // Last row items don't need bottom margin
+      &:nth-last-child(-n+2) {
+        margin-bottom: 0;
       }
     }
   }
@@ -480,6 +493,29 @@
   .my-6 {
     margin-top: 2rem !important;
     margin-bottom: 2rem !important;
+  }
+}
+
+/* Extra small screens (iPhone SE, etc.) */
+@media screen and (max-width: 375px) {
+  /* Services grid for very small screens */
+  .columns.is-justify-content-space-between {
+    gap: 0.5rem;
+    
+    .column.is-one-quarter {
+      width: calc(50% - 0.25rem) !important;
+      margin-bottom: 0.5rem;
+    }
+  }
+  
+  /* Reduce section padding on very small screens */
+  .sections {
+    padding: 0 0.5rem;
+  }
+  
+  .container {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
   }
 }
 
