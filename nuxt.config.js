@@ -49,7 +49,7 @@ export default {
       },
       {
         property: "og:image",
-        content: "/images/lokidoor-og-image.jpg"
+        content: "/images/logo.png"
       },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
@@ -69,7 +69,7 @@ export default {
       },
       {
         name: "twitter:image",
-        content: "/images/lokidoor-og-image.jpg"
+        content: "/images/logo.png"
       },
       
       // Business Info
@@ -97,12 +97,50 @@ export default {
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: true },
       { rel: "sitemap", type: "application/xml", href: "/sitemap.xml" },
       { rel: "manifest", href: "/manifest.json" },
+      // Favicon and Logo references
+      { rel: "icon", type: "image/png", href: "/images/logo.png" },
+      { rel: "apple-touch-icon", href: "/images/logo.png" },
+      { rel: "shortcut icon", href: "/images/logo.png" },
     ],
     script: [
       // Google Analytics 4 - External script load
       {
         async: true,
         src: 'https://www.googletagmanager.com/gtag/js?id=G-S5RTF05F41'
+      },
+      // JSON-LD Schema for Organization (Logo görünümü için)
+      {
+        type: 'application/ld+json',
+        json: {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Lokidoor Otomasyon",
+          "url": "https://www.lokidoor.com",
+          "logo": "https://www.lokidoor.com/images/logo.png",
+          "image": "https://www.lokidoor.com/images/logo.png",
+          "sameAs": [
+            "https://www.facebook.com/lokidoor",
+            "https://www.instagram.com/lokidoor",
+            "https://www.linkedin.com/company/lokidoor"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+90-553-186-91-46",
+            "contactType": "customer service",
+            "areaServed": "TR",
+            "availableLanguage": "Turkish"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Keçiören",
+            "addressLocality": "Ankara",
+            "postalCode": "06000",
+            "addressCountry": "TR"
+          },
+          "description": "Ankara'da otomatik kapı, kepenk, bariyer sistemleri kurulumu ve bakımı. 23+ yıl tecrübe, 250+ proje, %100 müşteri memnuniyeti.",
+          "foundingDate": "2000",
+          "slogan": "Güvenilir Otomasyon Çözümleri"
+        }
       }
     ]
   },
