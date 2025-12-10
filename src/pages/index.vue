@@ -105,28 +105,36 @@
           <p>Sunduğumuz başlıca hizmetler:</p>
           <ul>
             <li>
-              <strong>Kapı Sistemleri:</strong> Kepenk, fotoselli kapı, otomatik
-              kapılar ve özel çözümler.
+              <strong>Hangar Kapıları:</strong> Geniş açıklıklar için yüksek
+              güvenlikli endüstriyel kapı çözümleri.
             </li>
             <li>
-              <strong>Elektrik İşleri:</strong> Spot ışıklar, LED aydınlatmalar,
-              elektrik tesisatı ve bakım hizmetleri.
+              <strong>Shelter Kapıları:</strong> Lojistik ve yükleme alanları
+              için hava ve ısı yalıtımlı kapılar.
             </li>
             <li>
-              <strong>Alçı-Boya ve Fayans:</strong> İç ve dış mekan alçı, boya
-              uygulamaları ve fayans yapım/onarımları.
+              <strong>Blok Yol Bariyerleri:</strong> Araç giriş-çıkış kontrolü
+              için hidrolik bariyer sistemleri.
             </li>
             <li>
-              <strong>Sıhhi Tesisat:</strong> Profesyonel tesisat kurulumu,
-              bakım ve onarım hizmetleri.
+              <strong>Yangın Kapıları:</strong> Yönetmeliklere uygun, yangına
+              dayanımlı güvenlik kapıları.
             </li>
             <li>
-              <strong>Mobilya İmalatı ve Montajı:</strong> Özel tasarım
-              mobilyalar, montaj ve onarım.
+              <strong>Motorlu Kepenkler:</strong> Otomatik kepenk kurulumu,
+              uzaktan kontrol ve bakım.
             </li>
             <li>
-              <strong>Raf ve Stand Sistemleri:</strong> Üretim, montaj ve onarım
-              hizmetleri.
+              <strong>Seksiyonel Kapılar:</strong> Endüstriyel panel kapılarla
+              hızlı ve verimli geçiş çözümleri.
+            </li>
+            <li>
+              <strong>Bomba Tahrikli Kapılar:</strong> Yüksek güvenlik gerektiren
+              alanlar için patlamaya dayanıklı kapılar.
+            </li>
+            <li>
+              <strong>Bariyer Sistemleri:</strong> Kollu bariyer, road blocker
+              ve turnike entegrasyonları.
             </li>
           </ul>
           <p>

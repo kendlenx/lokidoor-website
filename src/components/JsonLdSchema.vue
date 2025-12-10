@@ -95,16 +95,56 @@ export default {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Otomatik Kapı Sistemleri",
-                    "description": "Hangar kapıları, shelter kapıları, seksiyonel kapılar, yangın kapıları kurulumu ve bakımı"
+                    "name": "Hangar Kapıları",
+                    "description": "Geniş açıklıklar için yüksek güvenlikli endüstriyel kapı çözümleri"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Kepenk Sistemleri",
-                    "description": "Motorlu kepenk kurulumu, bakımı ve onarımı"
+                    "name": "Shelter Kapıları",
+                    "description": "Lojistik ve yükleme alanları için hava ve ısı yalıtımlı kapılar"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Blok Yol Bariyerleri",
+                    "description": "Araç giriş-çıkış kontrolü için hidrolik bariyer sistemleri"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Yangın Kapıları",
+                    "description": "Yönetmeliklere uygun, yangına dayanımlı güvenlik kapıları"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Motorlu Kepenkler",
+                    "description": "Otomatik kepenk kurulumu, uzaktan kontrol ve bakım"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Seksiyonel Kapılar",
+                    "description": "Endüstriyel panel kapılarla hızlı ve verimli geçiş çözümleri"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Bomba Tahrikli Kapılar",
+                    "description": "Yüksek güvenlik gerektiren alanlar için patlamaya dayanıklı kapılar"
                   }
                 },
                 {
@@ -112,31 +152,7 @@ export default {
                   "itemOffered": {
                     "@type": "Service",
                     "name": "Bariyer Sistemleri",
-                    "description": "Blok yol bariyerleri, bariyer sistemleri kurulumu"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Elektrik Tesisatı",
-                    "description": "Spot ışıklar, LED aydınlatma, elektrik tesisatı kurulumu"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Sıhhi Tesisat",
-                    "description": "Profesyonel tesisat kurulumu, bakım ve onarım hizmetleri"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Mobilya İmalatı",
-                    "description": "Özel tasarım mobilya üretimi ve montajı"
+                    "description": "Kollu bariyer, road blocker ve turnike entegrasyonları"
                   }
                 }
               ]

@@ -20,12 +20,14 @@
 
 ### 🛠️ Hizmetlerimiz
 
-- 🚪 **Otomatik Kapı Sistemleri** - Kepenk, fotoselli kapı, otomatik kapılar
-- ⚡ **Elektrik İşleri** - Spot ışıklar, LED aydınlatma, elektrik tesisatı
-- 🎨 **Alçı-Boya ve Fayans** - Yapım ve onarım hizmetleri
-- 🔧 **Sıhhi Tesisat** - Profesyonel tesisat kurulumu ve bakımı
-- 🪑 **Mobilya İmalatı** - Özel tasarım mobilya üretimi ve montajı
-- 📦 **Raf ve Stand Sistemleri** - Üretim, montaj ve onarım
+- 🛫 **Hangar Kapıları** - Endüstriyel açıklıklar için yüksek güvenlikli çözümler
+- 🛡️ **Shelter Kapıları** - Yükleme alanlarında hava ve ısı yalıtımlı kapılar
+- 🚧 **Blok Yol Bariyerleri** - Araç kontrolü için hidrolik bariyer sistemleri
+- 🔥 **Yangın Kapıları** - Yönetmelik uyumlu yangına dayanıklı kapılar
+- ⚙️ **Motorlu Kepenkler** - Otomatik kepenk kurulumu ve bakım
+- 🧱 **Seksiyonel Kapılar** - Endüstriyel panelli kapı sistemleri
+- 💥 **Bomba Tahrikli Kapılar** - Patlamaya dayanıklı yüksek güvenlik kapıları
+- 🚦 **Bariyer Sistemleri** - Kollu bariyer ve road blocker çözümleri
 
 ---
 
