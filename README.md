@@ -5,6 +5,7 @@
   
   <p><strong>Modern, responsive ve etkileşimli kurumsal website</strong></p>
   
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/d98d7182f822486ca5830e192a68997e)](https://app.codacy.com/gh/kendlenx/lokidoor-website?utm_source=github.com&utm_medium=referral&utm_content=kendlenx/lokidoor-website&utm_campaign=Badge_Grade)
   [![Nuxt.js](https://img.shields.io/badge/Nuxt.js-2.18.1-00C58E?style=flat-square&logo=nuxtdotjs)](https://nuxtjs.org/)
   [![Vue.js](https://img.shields.io/badge/Vue.js-2.x-4FC08D?style=flat-square&logo=vuedotjs)](https://vuejs.org/)
   [![Sass](https://img.shields.io/badge/Sass-SCSS-CC6699?style=flat-square&logo=sass)](https://sass-lang.com/)
